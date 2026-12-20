@@ -1,0 +1,1965 @@
+{
+ "generado": "2026-12-20",
+ "primera_ejecucion": true,
+ "normas": [
+  {
+   "id": "rd434_2024",
+   "nombre": "RD 434/2024, arancel de derechos de los profesionales de la Procura",
+   "boe": "BOE-A-2024-8706",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-8706",
+   "motivo": "Es el arancel vigente: escalas, porcentajes, base de cálculo (art. 18), ejecución, recursos y tope de 75.000 €.",
+   "afecta": [
+    "cálculo de derechos",
+    "cuantía",
+    "recursos",
+    "ejecución",
+    "tasación"
+   ],
+   "articulos": [
+    {
+     "bloque": "pr",
+     "titulo": "[preambulo]",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6b39729a1bed98c3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1",
+     "titulo": "Artículo 1",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "cffc68b8e4f29244",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2",
+     "titulo": "Artículo 2",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "df427583fef97a27",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3",
+     "titulo": "Artículo 3",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "69aa17186eb251ac",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "dt",
+     "titulo": "Disposición transitoria única",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a87d32811c8f2df5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "dd",
+     "titulo": "Disposición derogatoria única",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "204dc08b5f733657",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "df",
+     "titulo": "Disposición final primera",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "cf91a691067a9a2c",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "df-2",
+     "titulo": "Disposición final segunda",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "f5d1360dcbd648a7",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "fi",
+     "titulo": "[firma]",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "60b3e28cd32815a6",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-2",
+     "titulo": "Artículo 1",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "15159fd3ba0136d8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-2",
+     "titulo": "Artículo 2",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "5a19340cfd37bbdd",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-2",
+     "titulo": "Artículo 3",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "d41dde8953435df0",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4",
+     "titulo": "Artículo 4",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "69245a6280307c81",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5",
+     "titulo": "Artículo 5",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "014edf17b63e14f3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6",
+     "titulo": "Artículo 6",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "f3e44da41b43a896",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7",
+     "titulo": "Artículo 7",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a9f4dfd04ceca319",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8",
+     "titulo": "Artículo 8",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "958b1ccd0652fea8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a9",
+     "titulo": "Artículo 9",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "000096156e066d02",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-3",
+     "titulo": "Artículo 10",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "f24811bfb54973ff",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-4",
+     "titulo": "Artículo 11",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "edd5f92867bf7975",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-5",
+     "titulo": "Artículo 12",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "b067605cda610f08",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-6",
+     "titulo": "Artículo 13",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "bdcfc41689c35b0c",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-7",
+     "titulo": "Artículo 14",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "5f521404b2a5ae54",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-8",
+     "titulo": "Artículo 15",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "712d52d27913a964",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-9",
+     "titulo": "Artículo 16",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "5c837d94834fd198",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-10",
+     "titulo": "Artículo 17",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "448e47578f405c2f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-11",
+     "titulo": "Artículo 18",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "3f4db9b64e81670e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-12",
+     "titulo": "Artículo 19",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "696061933054c177",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-3",
+     "titulo": "Artículo 20",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "77696381b2610bfc",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-4",
+     "titulo": "Artículo 21",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "092d1f343b367ed3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-5",
+     "titulo": "Artículo 22",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "610b57645e808f00",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-6",
+     "titulo": "Artículo 23",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "9d17a70ccb0b0e2c",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-7",
+     "titulo": "Artículo 24",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "b607f657957cbb12",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-8",
+     "titulo": "Artículo 25",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "d2cac94661299f03",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-9",
+     "titulo": "Artículo 26",
+     "motivo": "",
+     "fecha_bloque": "20240819",
+     "hash": "0782e58300ebc952",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-10",
+     "titulo": "Artículo 27",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "4a597f9e1f07cec4",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-11",
+     "titulo": "Artículo 28",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "24e561bb6ddf4090",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-12",
+     "titulo": "Artículo 29",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "ebdf88e338c2329f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-3",
+     "titulo": "Artículo 30",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "9b57dac54599175e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-4",
+     "titulo": "Artículo 31",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "d61da525de70e7c1",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-5",
+     "titulo": "Artículo 32",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "adec0872cc6098b5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-6",
+     "titulo": "Artículo 33",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "d12451a300452f08",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-7",
+     "titulo": "Artículo 34",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "444108397e8149dd",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-8",
+     "titulo": "Artículo 35",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "69e34a36b901b365",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-9",
+     "titulo": "Artículo 36",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "3610ed7945f1b19a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-10",
+     "titulo": "Artículo 37",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "d6a8b402b1fab65d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-11",
+     "titulo": "Artículo 38",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "2b075d4a625f892a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-12",
+     "titulo": "Artículo 39",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "295f99dd254ae666",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-2",
+     "titulo": "Artículo 40",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "8c598f5c0f2b38b8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-3",
+     "titulo": "Artículo 41",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "e3391d92b7845004",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-4",
+     "titulo": "Artículo 42",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6299bf2632a13ec6",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-5",
+     "titulo": "Artículo 43",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "68ff30b7fc576e4d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-6",
+     "titulo": "Artículo 44",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "0e2327fb52c051f2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-7",
+     "titulo": "Artículo 45",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "855532e7a1fd7b2e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-8",
+     "titulo": "Artículo 46",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "f00eac42ea69b861",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-9",
+     "titulo": "Artículo 47",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6c9919c4fa8c493e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-10",
+     "titulo": "Artículo 48",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "498ceb3350ea8e67",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4-11",
+     "titulo": "Artículo 49",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "ba9c3d92206ec329",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-2",
+     "titulo": "Artículo 50",
+     "motivo": "",
+     "fecha_bloque": "20240819",
+     "hash": "5a3bc542af12be82",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-3",
+     "titulo": "Artículo 51",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "523e40663e3b0e49",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-4",
+     "titulo": "Artículo 52",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "e9216ff7c8723841",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-5",
+     "titulo": "Artículo 53",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "df13723de1e7b1bc",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-6",
+     "titulo": "Artículo 54",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "7adad72f6bfeec3a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-7",
+     "titulo": "Artículo 55",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a6903c49583e43ed",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-8",
+     "titulo": "Artículo 56",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a2e5f7cc5808735f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-9",
+     "titulo": "Artículo 57",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "f2a2f5372f7d7185",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-10",
+     "titulo": "Artículo 58",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "2a13873de0ff3683",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5-11",
+     "titulo": "Artículo 59",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "2e55386a0096bf23",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-2",
+     "titulo": "Artículo 60",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "ef16f63f37b90b50",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-3",
+     "titulo": "Artículo 61",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "490ce06382ce6812",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-4",
+     "titulo": "Artículo 62",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "eba18e7c516c7ece",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-5",
+     "titulo": "Artículo 63",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a9d608fa7251ed5d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-6",
+     "titulo": "Artículo 64",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6c54ac1ee5d7c7ef",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-7",
+     "titulo": "Artículo 65",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a986975f9f87f066",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-8",
+     "titulo": "Artículo 66",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "5545dda0e02a06d4",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-9",
+     "titulo": "Artículo 67",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "377e612cbb544547",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-10",
+     "titulo": "Artículo 68",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "8698484a48002cbc",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6-11",
+     "titulo": "Artículo 69",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "303ee8df07e869cd",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-2",
+     "titulo": "Artículo 70",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "ade2024f66e03c95",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-3",
+     "titulo": "Artículo 71",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "3e35f683d7b86e0a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-4",
+     "titulo": "Artículo 72",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6d5a58d402ad04a1",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-5",
+     "titulo": "Artículo 73",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "7c44fb3c97555016",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-6",
+     "titulo": "Artículo 74",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "5169e81c109339c0",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-7",
+     "titulo": "Artículo 75",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "194dfde0286b8de4",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-8",
+     "titulo": "Artículo 76",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "eb1584c39f43790a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-9",
+     "titulo": "Artículo 77",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "1067eaea04bf7b8b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-10",
+     "titulo": "Artículo 78",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "38d88b4795f4ec1f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7-11",
+     "titulo": "Artículo 79",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "cbf6c24f3b9dc433",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-2",
+     "titulo": "Artículo 80",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "a2671ffa75a637b0",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-3",
+     "titulo": "Artículo 81",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "49515919ad0e529b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-4",
+     "titulo": "Artículo 82",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6d9bbe8030eb76ff",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-5",
+     "titulo": "Artículo 83",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "6268622d65d0c991",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-6",
+     "titulo": "Artículo 84",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "8cab088026dde057",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8-7",
+     "titulo": "Artículo 85",
+     "motivo": "",
+     "fecha_bloque": "20240502",
+     "hash": "ecbf774a4908e932",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20251220",
+   "derogada": false
+  },
+  {
+   "id": "rd1373_2003",
+   "nombre": "RD 1373/2003, arancel anterior (derogado)",
+   "boe": "BOE-A-2003-21104",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21104",
+   "motivo": "Se aplica a procedimientos iniciados antes del 2-5-2024 y a su régimen transitorio.",
+   "afecta": [
+    "arancel anterior",
+    "tasación"
+   ],
+   "articulos": [
+    {
+     "bloque": "a1",
+     "titulo": "Artículo 1",
+     "motivo": "",
+     "fecha_bloque": "20240418",
+     "hash": "3ff6d79d23270cc5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2",
+     "titulo": "Artículo 2",
+     "motivo": "",
+     "fecha_bloque": "20240418",
+     "hash": "82e9ee0b31216868",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3",
+     "titulo": "Artículo 3",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "c8282e47ee58dc28",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "dtunica",
+     "titulo": "Disposición transitoria única",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f81df52cb678dc3f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "ddunica",
+     "titulo": "Disposición derogatoria única",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "7d212f8293dbd46d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "dfprimera",
+     "titulo": "Disposición final primera",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "69ec0b1d218dbd47",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "dfsegunda",
+     "titulo": "Disposición final segunda",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f5d1360dcbd648a7",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a1-2",
+     "titulo": "Artículo 1",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "e787a02cc5892093",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-2",
+     "titulo": "Artículo 2",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "7353b91a946c8dfa",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a3-2",
+     "titulo": "Artículo 3",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "8cd542193a330d7a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4",
+     "titulo": "Artículo 4",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "c6683d39a27b7343",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a5",
+     "titulo": "Artículo 5",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "9b95f71c5c600521",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a6",
+     "titulo": "Artículo 6",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "c9912c4560bde200",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7",
+     "titulo": "Artículo 7",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "1c0dd6736cdc52c3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a8",
+     "titulo": "Artículo 8",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "fb0f2d1740dff0b8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a9",
+     "titulo": "Artículo 9",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "d8246b13c34b787a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a10",
+     "titulo": "Artículo 10",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "1ea42a572605518d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a11",
+     "titulo": "Artículo 11",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "0d6624ce082d6e42",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a12",
+     "titulo": "Artículo 12",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "4571cb4d179cf4a4",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a13",
+     "titulo": "Artículo 13",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "d54f62cd875af8a9",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a14",
+     "titulo": "Artículo 14",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "ee337b382d5a29ec",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a15",
+     "titulo": "Artículo 15",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "6e873efdf4a7ba3a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a16",
+     "titulo": "Artículo 16",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "5f22d707f8d89a61",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a17",
+     "titulo": "Artículo 17",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "c51a68d30421e88b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a18",
+     "titulo": "Artículo 18",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "22667117fd1a3ab3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a19",
+     "titulo": "Artículo 19",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "504e46b34de93909",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a20",
+     "titulo": "Artículo 20",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "ccffdcddcf9b8e0e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a21",
+     "titulo": "Artículo 21",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "8668e11bf6a79569",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a22",
+     "titulo": "Artículo 22",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "62603cf792c95dfe",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a23",
+     "titulo": "Artículo 23",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "c55b956974efeac5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a24",
+     "titulo": "Artículo 24",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "d2e6b2ac2b788ca1",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a25",
+     "titulo": "Artículo 25",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "13d4acdb95eec945",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a26",
+     "titulo": "Artículo 26",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "c87b8b7bc0bc00df",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a26bis",
+     "titulo": "Artículo 26 bis",
+     "motivo": "",
+     "fecha_bloque": "20060129",
+     "hash": "e33cb1eccbc1a031",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a27",
+     "titulo": "Artículo 27",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "0d72c530936aaa4a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a28",
+     "titulo": "Artículo 28",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f1c86e181ce10c0a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a29",
+     "titulo": "Artículo 29",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "a9577c7268b097a5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a30",
+     "titulo": "Artículo 30",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "2458be551ccba122",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a31",
+     "titulo": "Artículo 31",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "be3674be908c9bed",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a32",
+     "titulo": "Artículo 32",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f29252e0da2a3f92",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a33",
+     "titulo": "Artículo 33",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "ffffc5024facacd6",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a34",
+     "titulo": "Artículo 34",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "2916de61910b240b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a35",
+     "titulo": "Artículo 35",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "b03a77d232162fda",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a36",
+     "titulo": "Artículo 36",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f8f65902ce31d4aa",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a37",
+     "titulo": "Artículo 37",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "16099c6b643073bf",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a38",
+     "titulo": "Artículo 38",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "77bad0638df96674",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a39",
+     "titulo": "Artículo 39",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "9aa34f70b70b87f5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a40",
+     "titulo": "Artículo 40",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "2f5625e4992405a4",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a41",
+     "titulo": "Artículo 41",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "337a1b6cb4833746",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a42",
+     "titulo": "Artículo 42",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "4c6ff75a62244f4f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a43",
+     "titulo": "Artículo 43",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "0792c44b0c18e364",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a44",
+     "titulo": "Artículo 44",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "47fc5857f685bd45",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a45",
+     "titulo": "Artículo 45",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "86b512b95799f8a2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a46",
+     "titulo": "Artículo 46",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "cd2e5902bedb50ed",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a47",
+     "titulo": "Artículo 47",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "21dd03fa750c83d9",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a48",
+     "titulo": "Artículo 48",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "36d2abc1029b3619",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a49",
+     "titulo": "Artículo 49",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "d8ef2d91538551bf",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a50",
+     "titulo": "Artículo 50",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "2e7878e185e4f864",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a51",
+     "titulo": "Artículo 51",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "6a0cd605dc6dd320",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a52",
+     "titulo": "Artículo 52",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "b64e408ea9b3690b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a53",
+     "titulo": "Artículo 53",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "218fafb45617925b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a54",
+     "titulo": "Artículo 54",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "25164621a7bdee90",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a55",
+     "titulo": "Artículo 55",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "3bb53dfa4c45b26b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a56",
+     "titulo": "Artículo 56",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "461162cf8549740e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a57",
+     "titulo": "Artículo 57",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "fc40f69a57b087a0",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a58",
+     "titulo": "Artículo 58",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "56143da5c1ea718d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a59",
+     "titulo": "Artículo 59",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "cc0ad2edeb45eb8c",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a60",
+     "titulo": "Artículo 60",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "ee98413d3619c0ab",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a61",
+     "titulo": "Artículo 61",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "79759a0bfd7b636a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a62",
+     "titulo": "Artículo 62",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "cfa29917a8a94bf3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a63",
+     "titulo": "Artículo 63",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "56edb77cb76c91b5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a64",
+     "titulo": "Artículo 64",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "f948598f50fe8a1e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a65",
+     "titulo": "Artículo 65",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "8554e2cd979fd00f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a66",
+     "titulo": "Artículo 66",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "af1fe70e25ebfa28",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a67",
+     "titulo": "Artículo 67",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "7f8a9f9d0b249c13",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a68",
+     "titulo": "Artículo 68",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "53529e2a6b968ff7",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a69",
+     "titulo": "Artículo 69",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "145bc944c75ee962",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a70",
+     "titulo": "Artículo 70",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "a5b9ba1a624f8de3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a71",
+     "titulo": "Artículo 71",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "ecba64826dca734b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a72",
+     "titulo": "Artículo 72",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "6979b90ef5fa8810",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a73",
+     "titulo": "Artículo 73",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "8236c7adc67dfb2d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a74",
+     "titulo": "Artículo 74",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "5c94ce6bf6f29935",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a75",
+     "titulo": "Artículo 75",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "5be424f2c7125afe",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a76",
+     "titulo": "Artículo 76",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "82ca36011211be19",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a77",
+     "titulo": "Artículo 77",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "7fff60451836efce",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a78",
+     "titulo": "Artículo 78",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "36c8399ea013ba13",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a79",
+     "titulo": "Artículo 79",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "abdc2fb84e73e31e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a80",
+     "titulo": "Artículo 80",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "114f459673d63b8e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a81",
+     "titulo": "Artículo 81",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "9ee799dfdd25b8ba",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a82",
+     "titulo": "Artículo 82",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "32dfd923bdf9a570",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a83",
+     "titulo": "Artículo 83",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "3df585fd06e47bd6",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a84",
+     "titulo": "Artículo 84",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "d01a2d52af68405f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a85",
+     "titulo": "Artículo 85",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "73ded8df7eb71cc9",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a86",
+     "titulo": "Artículo 86",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "b040f4147c9b91e8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a87",
+     "titulo": "Artículo 87",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "a3ed1c65dee222d2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a88",
+     "titulo": "Artículo 88",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "6edb7eb1a363342a",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a89",
+     "titulo": "Artículo 89",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "ea64ec88515de503",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a90",
+     "titulo": "Artículo 90",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "58595006dd48589e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a91",
+     "titulo": "Artículo 91",
+     "motivo": "",
+     "fecha_bloque": "20031121",
+     "hash": "7e7302d260064d18",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20251218",
+   "derogada": true
+  },
+  {
+   "id": "lec",
+   "nombre": "Ley 1/2000, de Enjuiciamiento Civil",
+   "boe": "BOE-A-2000-323",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-323",
+   "motivo": "Cuantía, procedimiento por razón de la cuantía y costas.",
+   "afecta": [
+    "cuantía",
+    "tasación",
+    "costas"
+   ],
+   "articulos": [
+    {
+     "bloque": "a32",
+     "titulo": "Artículo 32",
+     "motivo": "Intervención no preceptiva de abogado y procurador: costas.",
+     "fecha_bloque": "20250403",
+     "hash": "dfd3cc1d4b8ea61b",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a241",
+     "titulo": "Artículo 241",
+     "motivo": "Qué gastos son costas (derechos del procurador).",
+     "fecha_bloque": "20130224",
+     "hash": "285f5f6f88835ee0",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a242",
+     "titulo": "Artículo 242",
+     "motivo": "Tasación de costas.",
+     "fecha_bloque": "20100504",
+     "hash": "eeb4530d53d372a5",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a245",
+     "titulo": "Artículo 245",
+     "motivo": "Impugnación de la tasación por indebidas o excesivas.",
+     "fecha_bloque": "20250403",
+     "hash": "239dc6a5575ffdbd",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a2-15",
+     "titulo": "Artículo 245 bis",
+     "motivo": "Impugnación de la tasación por indebidas o excesivas.",
+     "fecha_bloque": "20250403",
+     "hash": "f4320db5aad17515",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a246",
+     "titulo": "Artículo 246",
+     "motivo": "Resolución de la impugnación.",
+     "fecha_bloque": "20250403",
+     "hash": "c3c0afcff3a42cb2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a249",
+     "titulo": "Artículo 249",
+     "motivo": "Ámbito del juicio ordinario por materia y cuantía.",
+     "fecha_bloque": "20240320",
+     "hash": "ea2901352d8a7d2e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a250",
+     "titulo": "Artículo 250",
+     "motivo": "Ámbito del juicio verbal por materia y cuantía.",
+     "fecha_bloque": "20240320",
+     "hash": "a96945b074ef3cf1",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a251",
+     "titulo": "Artículo 251",
+     "motivo": "Reglas para fijar la cuantía.",
+     "fecha_bloque": "20091224",
+     "hash": "44d822d693b209b2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a252",
+     "titulo": "Artículo 252",
+     "motivo": "Acumulación de acciones y pluralidad de partes en la cuantía.",
+     "fecha_bloque": "20091224",
+     "hash": "13394205c4dbc7b8",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a253",
+     "titulo": "Artículo 253",
+     "motivo": "Expresión de la cuantía en la demanda.",
+     "fecha_bloque": "20010108",
+     "hash": "7d04d2291a1ac6ca",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a254",
+     "titulo": "Artículo 254",
+     "motivo": "Control de oficio de la cuantía.",
+     "fecha_bloque": "20151001",
+     "hash": "cf249716dcafa7f7",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a255",
+     "titulo": "Artículo 255",
+     "motivo": "Impugnación de la cuantía por el demandado.",
+     "fecha_bloque": "20250403",
+     "hash": "38b25c84efbe6945",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a394",
+     "titulo": "Artículo 394",
+     "motivo": "Condena en costas de primera instancia: totales, parciales y límite del tercio.",
+     "fecha_bloque": "20250403",
+     "hash": "57935575f48928e2",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a395",
+     "titulo": "Artículo 395",
+     "motivo": "Allanamiento y costas.",
+     "fecha_bloque": "20250403",
+     "hash": "2a56d3a43dc343ea",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a398",
+     "titulo": "Artículo 398",
+     "motivo": "Costas de los recursos.",
+     "fecha_bloque": "20240320",
+     "hash": "3223f0259a235363",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a539",
+     "titulo": "Artículo 539",
+     "motivo": "Costas en la ejecución: intervención de procurador.",
+     "fecha_bloque": "20250403",
+     "hash": "4d73ff0e55cc63f9",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a559",
+     "titulo": "Artículo 559",
+     "motivo": "Oposición a la ejecución por defectos procesales: costas.",
+     "fecha_bloque": "20151007",
+     "hash": "4e40acc3ec0b8eae",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a561",
+     "titulo": "Artículo 561",
+     "motivo": "Costas en la oposición por motivos de fondo.",
+     "fecha_bloque": "20240320",
+     "hash": "54f15a6a0738be41",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261130",
+   "derogada": false
+  },
+  {
+   "id": "ljca",
+   "nombre": "Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa",
+   "boe": "BOE-A-1998-16718",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718",
+   "motivo": "Cuantía y costas en el orden contencioso-administrativo.",
+   "afecta": [
+    "cuantía",
+    "tasación",
+    "costas"
+   ],
+   "articulos": [
+    {
+     "bloque": "a40",
+     "titulo": "Artículo 40",
+     "motivo": "Fijación de la cuantía por el LAJ.",
+     "fecha_bloque": "20100504",
+     "hash": "a8c3cdc6475fbeb3",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a41",
+     "titulo": "Artículo 41",
+     "motivo": "Concepto de cuantía, pluralidad y acumulación.",
+     "fecha_bloque": "19981214",
+     "hash": "8f6432c5f68dda59",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a42",
+     "titulo": "Artículo 42",
+     "motivo": "Valor económico de la pretensión y cuantía indeterminada.",
+     "fecha_bloque": "20100504",
+     "hash": "e8b07fb6289426ef",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a81",
+     "titulo": "Artículo 81",
+     "motivo": "Apelación y cuantía.",
+     "fecha_bloque": "20240320",
+     "hash": "88536e24b00dd708",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a139",
+     "titulo": "Artículo 139",
+     "motivo": "Costas en primera instancia y límite.",
+     "fecha_bloque": "20240320",
+     "hash": "eacd059e30abadf2",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20260305",
+   "derogada": false
+  },
+  {
+   "id": "lrjs",
+   "nombre": "Ley 36/2011, reguladora de la Jurisdicción Social",
+   "boe": "BOE-A-2011-15936",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936",
+   "motivo": "Cuantía y costas en el orden social.",
+   "afecta": [
+    "cuantía",
+    "tasación",
+    "costas"
+   ],
+   "articulos": [
+    {
+     "bloque": "a26",
+     "titulo": "Artículo 26",
+     "motivo": "Acumulación de acciones.",
+     "fecha_bloque": "20240320",
+     "hash": "6f396851c924545e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a191",
+     "titulo": "Artículo 191",
+     "motivo": "Acceso a suplicación.",
+     "fecha_bloque": "20240320",
+     "hash": "9806a127a621878c",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a192",
+     "titulo": "Artículo 192",
+     "motivo": "Determinación de la cuantía.",
+     "fecha_bloque": "20111211",
+     "hash": "4af95014295bb76d",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a235",
+     "titulo": "Artículo 235",
+     "motivo": "Costas en el orden social.",
+     "fecha_bloque": "20111211",
+     "hash": "559a2aafaf793a04",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20260827",
+   "derogada": false
+  },
+  {
+   "id": "ley10_2012",
+   "nombre": "Ley 10/2012, de tasas judiciales",
+   "boe": "BOE-A-2012-14831",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14831",
+   "motivo": "Tasa judicial que se incluye como suplido.",
+   "afecta": [
+    "suplidos"
+   ],
+   "articulos": []
+  },
+  {
+   "id": "lopj",
+   "nombre": "Ley Orgánica 6/1985, del Poder Judicial",
+   "boe": "BOE-A-1985-12666",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666",
+   "motivo": "Depósitos para recurrir.",
+   "afecta": [
+    "suplidos"
+   ],
+   "articulos": [
+    {
+     "bloque": "decimoquinta",
+     "titulo": "Disposición adicional decimoquinta",
+     "motivo": "Depósitos para recurrir.",
+     "fecha_bloque": "20250123",
+     "hash": "bd72551b2e946ae9",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261209",
+   "derogada": false
+  },
+  {
+   "id": "lajg",
+   "nombre": "Ley 1/1996, de asistencia jurídica gratuita",
+   "boe": "BOE-A-1996-750",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-750",
+   "motivo": "Justicia gratuita y costas.",
+   "afecta": [
+    "justicia gratuita"
+   ],
+   "articulos": [
+    {
+     "bloque": "a6",
+     "titulo": "Artículo 6",
+     "motivo": "Contenido material del derecho.",
+     "fecha_bloque": "20250403",
+     "hash": "dadea452e5b3ceb7",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a36",
+     "titulo": "Artículo 36",
+     "motivo": "Efectos económicos.",
+     "fecha_bloque": "20250403",
+     "hash": "f3e0ec070c8c9079",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261015",
+   "derogada": false
+  },
+  {
+   "id": "iva",
+   "nombre": "Ley 37/1992, del IVA",
+   "boe": "BOE-A-1992-28740",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+   "motivo": "Tipo de IVA aplicado a los derechos.",
+   "afecta": [
+    "IVA"
+   ],
+   "articulos": [
+    {
+     "bloque": "a90",
+     "titulo": "Artículo 90",
+     "motivo": "Tipo general del 21 %.",
+     "fecha_bloque": "20120715",
+     "hash": "df567f313c405c9f",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261204",
+   "derogada": false
+  },
+  {
+   "id": "irpf",
+   "nombre": "Ley 35/2006, del IRPF",
+   "boe": "BOE-A-2006-20764",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+   "motivo": "Retención del 15 % por defecto.",
+   "afecta": [
+    "IRPF"
+   ],
+   "articulos": [
+    {
+     "bloque": "a101",
+     "titulo": "Artículo 101",
+     "motivo": "Retenciones sobre rendimientos de actividades profesionales.",
+     "fecha_bloque": "20270101",
+     "hash": "792127a6919e739a",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261125",
+   "derogada": false
+  }
+ ],
+ "errores": [
+  "ley10_2012: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2012-14831/texto: HTTP Error 404: Not Found"
+ ]
+}
