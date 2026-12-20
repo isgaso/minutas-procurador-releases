@@ -1854,8 +1854,8 @@
   {
    "id": "ley10_2012",
    "nombre": "Ley 10/2012, de tasas judiciales",
-   "boe": "BOE-A-2012-14801",
-   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14801",
+   "boe": "BOE-A-2012-14405",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14405",
    "motivo": "Tasa judicial que se incluye como suplido.",
    "afecta": [
     "suplidos"
@@ -1960,6 +1960,6 @@
   }
  ],
  "errores": [
-  "ley10_2012: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2012-14801/texto: HTTP Error 404: Not Found"
+  "ley10_2012: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2012-14405/texto: HTTP Error 404: Not Found"
  ]
 }
