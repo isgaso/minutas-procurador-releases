@@ -1854,13 +1854,40 @@
   {
    "id": "ley10_2012",
    "nombre": "Ley 10/2012, de tasas judiciales",
-   "boe": "BOE-A-2012-14405",
-   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14405",
+   "boe": "BOE-A-2012-14301",
+   "enlace": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-14301",
    "motivo": "Tasa judicial que se incluye como suplido.",
    "afecta": [
     "suplidos"
    ],
-   "articulos": []
+   "articulos": [
+    {
+     "bloque": "a2",
+     "titulo": "Artículo 2",
+     "motivo": "Sujetos pasivos y exenciones.",
+     "fecha_bloque": "20130224",
+     "hash": "46531acc3897946f",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a4",
+     "titulo": "Artículo 4",
+     "motivo": "Exenciones.",
+     "fecha_bloque": "20150730",
+     "hash": "0c8e5c433743877e",
+     "cambio_detectado": ""
+    },
+    {
+     "bloque": "a7",
+     "titulo": "Artículo 7",
+     "motivo": "Cuota de la tasa.",
+     "fecha_bloque": "20170527",
+     "hash": "2440654822148bdb",
+     "cambio_detectado": ""
+    }
+   ],
+   "fecha_actualizacion": "20261203",
+   "derogada": false
   },
   {
    "id": "lopj",
@@ -1959,7 +1986,5 @@
    "derogada": false
   }
  ],
- "errores": [
-  "ley10_2012: https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2012-14405/texto: HTTP Error 404: Not Found"
- ]
+ "errores": []
 }
